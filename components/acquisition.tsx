@@ -6,7 +6,7 @@ import { Button, WhatsAppIcon } from "@/components/ui/button";
 
 export function Acquisition() {
   return (
-    <Section id="adquirir" className="bg-teal-800/5 dark:bg-teal-900/40">
+    <Section id="adquirir" className="bg-teal-800/5 dark:bg-surface-alt/30">
       <SectionHeader
         id="adquirir-title"
         eyebrow="Adquisición"
@@ -18,19 +18,19 @@ export function Acquisition() {
         initial={{ opacity: 0, scale: 0.98 }}
         whileInView={{ opacity: 1, scale: 1 }}
         viewport={{ once: true }}
-        className="mx-auto max-w-2xl rounded-[2rem] border border-teal-700/20 bg-cream-50 p-10 text-center shadow-xl shadow-teal-900/10 dark:border-teal-600/30 dark:bg-teal-950/80"
+        className="card-surface mx-auto max-w-2xl rounded-[2rem] border border-teal-700/20 bg-cream-50 p-10 text-center shadow-xl shadow-teal-900/10 dark:shadow-teal-950/20"
       >
         <p className="text-sm font-semibold tracking-wide text-teal-700 uppercase dark:text-sage-300">
           Precio
         </p>
-        <p className="mt-3 font-display text-3xl text-neutral-900 sm:text-4xl dark:text-cream-50">
+        <p className="mt-3 font-display text-3xl text-neutral-900 sm:text-4xl dark:text-foreground">
           Medio cuatro — bajo cinco cifras
         </p>
-        <p className="mt-2 text-lg text-neutral-600 dark:text-neutral-300">
+        <p className="mt-2 text-lg text-neutral-600 dark:text-muted">
           (USD) o{" "}
           <span className="font-semibold text-teal-800 dark:text-teal-200">Make Offer</span>
         </p>
-        <p className="mt-4 text-sm text-neutral-500 dark:text-neutral-400">
+        <p className="mt-4 text-sm text-neutral-500 dark:text-muted">
           Consulte disponibilidad, historial y condiciones de transferencia por WhatsApp.
         </p>
 

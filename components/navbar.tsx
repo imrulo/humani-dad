@@ -22,7 +22,7 @@ export function Navbar() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "border-b border-teal-900/10 bg-cream-50/90 shadow-sm backdrop-blur-md dark:border-teal-800/30 dark:bg-teal-950/90"
+          ? "border-b border-teal-900/10 bg-cream-50/90 shadow-sm backdrop-blur-md dark:border-sage-400/20 dark:bg-background/85"
           : "bg-transparent"
       }`}
     >
@@ -32,7 +32,7 @@ export function Navbar() {
       >
         <Link
           href="#inicio"
-          className="group flex items-center gap-2 font-display text-xl tracking-tight text-teal-800 dark:text-cream-50"
+          className="group flex items-center gap-2 font-display text-xl tracking-tight text-teal-800 dark:text-foreground"
         >
           <span className="relative">
             <span className="absolute -inset-2 rounded-full bg-teal-500/20 blur-md transition group-hover:bg-teal-400/30" />
@@ -47,7 +47,7 @@ export function Navbar() {
             <li key={link.href}>
               <Link
                 href={link.href}
-                className="text-sm font-medium text-neutral-700 transition hover:text-teal-700 dark:text-neutral-300 dark:hover:text-sage-300"
+                className="text-sm font-medium text-neutral-700 transition hover:text-teal-700 dark:text-muted dark:hover:text-sage-300"
               >
                 {link.label}
               </Link>
@@ -67,7 +67,7 @@ export function Navbar() {
           <ThemeToggle />
           <button
             type="button"
-            className="rounded-lg p-2 text-teal-800 dark:text-cream-50"
+            className="rounded-lg p-2 text-teal-800 dark:text-foreground"
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Cerrar menú" : "Abrir menú"}
@@ -89,14 +89,14 @@ export function Navbar() {
           id="mobile-menu"
           initial={{ opacity: 0, height: 0 }}
           animate={{ opacity: 1, height: "auto" }}
-          className="border-t border-teal-900/10 bg-cream-50 px-5 pb-6 md:hidden dark:border-teal-800/30 dark:bg-teal-950"
+          className="border-t border-teal-900/10 bg-cream-50 px-5 pb-6 md:hidden dark:border-sage-400/20 dark:bg-surface"
         >
           <ul className="flex flex-col gap-4 pt-4">
             {NAV_LINKS.map((link) => (
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className="block text-base font-medium text-neutral-800 dark:text-cream-50"
+                  className="block text-base font-medium text-neutral-800 dark:text-foreground"
                   onClick={() => setOpen(false)}
                 >
                   {link.label}

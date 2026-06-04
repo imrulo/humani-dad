@@ -7,7 +7,7 @@ import { Button, WhatsAppIcon } from "@/components/ui/button";
 export function FinalCta() {
   return (
     <section className="relative overflow-hidden py-24 md:py-32">
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-teal-700 via-teal-800 to-teal-950" />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-teal-600 via-teal-700 to-teal-800 dark:from-teal-600 dark:via-teal-700 dark:to-[#1a4540]" />
       <div className="grain pointer-events-none absolute inset-0 opacity-30" aria-hidden />
 
       <motion.div

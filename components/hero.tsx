@@ -27,7 +27,7 @@ export function Hero() {
         <div>
           <motion.p
             variants={fadeUp}
-            className="mb-4 inline-flex items-center gap-2 rounded-full border border-teal-700/20 bg-cream-100/80 px-4 py-1.5 text-sm font-medium text-teal-800 dark:border-teal-600/40 dark:bg-teal-900/40 dark:text-sage-300"
+            className="mb-4 inline-flex items-center gap-2 rounded-full border border-teal-700/20 bg-cream-100/80 px-4 py-1.5 text-sm font-medium text-teal-800 dark:border-sage-400/30 dark:bg-surface dark:text-sage-300"
           >
             <span className="h-2 w-2 rounded-full bg-emerald-500" aria-hidden />
             Disponible — adquisición premium
@@ -36,7 +36,7 @@ export function Hero() {
           <motion.h1
             id="hero-title"
             variants={fadeUp}
-            className="font-display text-4xl leading-[1.1] text-neutral-900 sm:text-5xl md:text-6xl dark:text-cream-50"
+            className="font-display text-4xl leading-[1.1] text-neutral-900 sm:text-5xl md:text-6xl dark:text-foreground"
           >
             <span className="block text-teal-700 dark:text-teal-300">{DOMAIN}</span>
             <span className="mt-2 block">— La esencia de la humanidad</span>
@@ -44,7 +44,7 @@ export function Hero() {
 
           <motion.p
             variants={fadeUp}
-            className="mt-6 max-w-xl text-lg leading-relaxed text-neutral-600 dark:text-neutral-300"
+            className="mt-6 max-w-xl text-lg leading-relaxed text-neutral-600 dark:text-muted"
           >
             <em>Humani</em> evoca humanidad en español; <em>dad</em> añade calidez, paternidad y
             memorabilidad global. Un dominio corto, emotivo y listo para marcas que ponen a las
@@ -63,7 +63,7 @@ export function Hero() {
 
           <motion.ul
             variants={fadeUp}
-            className="mt-10 flex flex-wrap gap-6 text-sm text-neutral-500 dark:text-neutral-400"
+            className="mt-10 flex flex-wrap gap-6 text-sm text-neutral-500 dark:text-muted"
           >
             <li className="flex items-center gap-2">
               <span className="text-amber-600 dark:text-amber-400" aria-hidden>
@@ -87,11 +87,11 @@ export function Hero() {
         </div>
 
         <motion.div variants={fadeUp} className="relative mx-auto w-full max-w-md lg:max-w-none">
-          <div className="relative aspect-square overflow-hidden rounded-[2rem] border border-teal-800/10 bg-gradient-to-br from-teal-700/10 via-cream-100 to-sage-300/30 p-8 shadow-2xl shadow-teal-900/10 dark:border-teal-600/20 dark:from-teal-900/40 dark:via-teal-950 dark:to-teal-800/30">
+          <div className="relative aspect-square overflow-hidden rounded-[2rem] border border-teal-800/10 bg-gradient-to-br from-teal-700/10 via-cream-100 to-sage-300/30 p-8 shadow-2xl shadow-teal-900/10 dark:border-sage-400/25 dark:from-teal-600/20 dark:via-surface dark:to-surface-alt">
             <div className="flex h-full flex-col items-center justify-center text-center">
               <p className="font-display text-6xl text-teal-700 dark:text-teal-300">humani</p>
               <p className="mt-2 font-display text-5xl text-amber-700/90 dark:text-amber-400">.dad</p>
-              <p className="mt-8 max-w-xs text-sm leading-relaxed text-neutral-600 dark:text-neutral-300">
+              <p className="mt-8 max-w-xs text-sm leading-relaxed text-neutral-600 dark:text-muted">
                 Humanidad + paternidad + identidad digital memorable
               </p>
             </div>

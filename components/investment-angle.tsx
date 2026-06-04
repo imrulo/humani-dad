@@ -28,15 +28,15 @@ export function InvestmentAngle() {
         {stats.map((stat) => (
           <div
             key={stat.label}
-            className="rounded-2xl border border-amber-600/15 bg-gradient-to-b from-amber-50/80 to-cream-50 p-6 dark:border-amber-500/20 dark:from-amber-950/20 dark:to-teal-900/30"
+            className="rounded-2xl border border-amber-600/15 bg-gradient-to-b from-amber-50/80 to-cream-50 p-6 dark:border-amber-500/25 dark:from-amber-500/10 dark:to-surface"
           >
-            <p className="text-sm font-medium text-neutral-500 dark:text-neutral-400">
+            <p className="text-sm font-medium text-neutral-500 dark:text-muted">
               {stat.label}
             </p>
             <p className="mt-2 font-display text-2xl text-teal-800 dark:text-teal-200">
               {stat.value}
             </p>
-            <p className="mt-1 text-sm text-neutral-600 dark:text-neutral-300">{stat.detail}</p>
+            <p className="mt-1 text-sm text-neutral-600 dark:text-muted">{stat.detail}</p>
           </div>
         ))}
       </motion.div>
@@ -45,7 +45,7 @@ export function InvestmentAngle() {
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         viewport={{ once: true }}
-        className="mt-12 border-l-4 border-teal-600 pl-6 text-lg italic text-neutral-700 dark:border-teal-400 dark:text-neutral-200"
+        className="mt-12 border-l-4 border-teal-600 pl-6 text-lg italic text-neutral-700 dark:border-teal-400 dark:text-muted"
       >
         «En un mercado saturado de nombres genéricos, humani.dad suena a promesa — no a
         plantilla. Eso es lo que separa un dominio de cinco cifras de uno olvidable.»

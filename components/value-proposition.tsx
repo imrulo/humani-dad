@@ -52,7 +52,7 @@ export function ValueProposition() {
           <motion.article
             key={item.title}
             variants={scaleIn}
-            className="group rounded-3xl border border-teal-800/10 bg-cream-50/80 p-7 transition hover:border-teal-700/30 hover:shadow-lg hover:shadow-teal-900/5 dark:border-teal-700/25 dark:bg-teal-900/25 dark:hover:border-sage-400/30"
+            className="card-surface group rounded-3xl border border-teal-800/10 bg-cream-50/80 p-7 transition hover:border-teal-700/30 hover:shadow-lg hover:shadow-teal-900/5 dark:hover:border-sage-400/35"
           >
             <span
               className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-teal-700/10 text-xl text-teal-700 dark:bg-teal-600/20 dark:text-sage-300"
@@ -60,10 +60,10 @@ export function ValueProposition() {
             >
               {item.icon}
             </span>
-            <h3 className="text-xl font-semibold text-neutral-900 dark:text-cream-50">
+            <h3 className="text-xl font-semibold text-neutral-900 dark:text-foreground">
               {item.title}
             </h3>
-            <p className="mt-2 leading-relaxed text-neutral-600 dark:text-neutral-300">
+            <p className="mt-2 leading-relaxed text-neutral-600 dark:text-muted">
               {item.description}
             </p>
           </motion.article>

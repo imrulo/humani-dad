@@ -5,17 +5,17 @@ type ButtonVariant = "primary" | "secondary" | "whatsapp" | "ghost";
 
 const variants: Record<ButtonVariant, string> = {
   primary:
-    "bg-teal-700 text-cream-50 shadow-lg shadow-teal-900/20 hover:bg-teal-800 focus-visible:ring-teal-600 dark:bg-teal-600 dark:hover:bg-teal-500",
+    "bg-teal-700 text-cream-50 shadow-lg shadow-teal-900/20 hover:bg-teal-800 focus-visible:ring-teal-600 dark:bg-teal-500 dark:text-foreground dark:hover:bg-teal-400",
   secondary:
-    "border border-teal-700/30 bg-cream-50/80 text-teal-800 hover:border-teal-700/50 hover:bg-cream-100 focus-visible:ring-teal-600 dark:border-sage-400/30 dark:bg-teal-950/50 dark:text-cream-50 dark:hover:bg-teal-900/60",
+    "border border-teal-700/30 bg-cream-50/80 text-teal-800 hover:border-teal-700/50 hover:bg-cream-100 focus-visible:ring-teal-600 dark:border-sage-400/35 dark:bg-surface dark:text-foreground dark:hover:bg-surface-alt",
   whatsapp:
     "bg-[#25D366] text-white shadow-lg shadow-emerald-900/25 hover:bg-[#20BD5A] focus-visible:ring-[#25D366]",
   ghost:
-    "text-teal-800 hover:bg-teal-700/10 dark:text-sage-300 dark:hover:bg-teal-800/40",
+    "text-teal-800 hover:bg-teal-700/10 dark:text-sage-300 dark:hover:bg-surface-alt",
 };
 
 const base =
-  "inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-cream-50 dark:focus-visible:ring-offset-teal-950";
+  "inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-cream-50 dark:focus-visible:ring-offset-background";
 
 type ButtonProps = {
   variant?: ButtonVariant;

@@ -19,7 +19,7 @@ const parts = [
 
 export function DomainBreakdown() {
   return (
-    <Section id="por-que" className="bg-cream-100/50 dark:bg-teal-950/50">
+    <Section id="por-que" className="bg-cream-100/50 dark:bg-surface-alt/40">
       <SectionHeader
         id="por-que-title"
         eyebrow="Anatomía del dominio"
@@ -38,14 +38,14 @@ export function DomainBreakdown() {
           <motion.article
             key={part.word}
             variants={scaleIn}
-            className="rounded-3xl border border-teal-800/10 bg-cream-50 p-8 shadow-sm dark:border-teal-700/30 dark:bg-teal-900/30"
+            className="card-surface rounded-3xl border border-teal-800/10 bg-cream-50 p-8 shadow-sm dark:shadow-none"
           >
             <div
               className={`mb-4 inline-block rounded-2xl bg-gradient-to-r ${part.accent} px-4 py-2 font-display text-2xl text-white`}
             >
               {part.word}
             </div>
-            <p className="text-neutral-700 dark:text-neutral-200">{part.meaning}</p>
+            <p className="text-neutral-700 dark:text-muted">{part.meaning}</p>
           </motion.article>
         ))}
       </motion.div>
@@ -54,12 +54,12 @@ export function DomainBreakdown() {
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
-        className="mt-12 rounded-3xl border border-dashed border-teal-700/25 bg-gradient-to-r from-teal-700/5 to-sage-400/10 p-8 text-center dark:border-teal-500/30"
+        className="mt-12 rounded-3xl border border-dashed border-teal-700/25 bg-gradient-to-r from-teal-700/5 to-sage-400/10 p-8 text-center dark:border-sage-400/30 dark:from-teal-500/10 dark:to-sage-500/10"
       >
         <p className="font-display text-3xl text-teal-800 dark:text-teal-200">
           humani + dad = humanidad con alma
         </p>
-        <p className="mx-auto mt-3 max-w-2xl text-neutral-600 dark:text-neutral-300">
+        <p className="mx-auto mt-3 max-w-2xl text-neutral-600 dark:text-muted">
           Pronunciable en español e inglés. Corto, fonético y con gancho emocional — tres pilares de
           brandability en dominios de cinco figuras.
         </p>

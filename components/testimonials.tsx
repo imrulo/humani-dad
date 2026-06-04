@@ -24,7 +24,7 @@ const quotes = [
 
 export function Testimonials() {
   return (
-    <Section className="bg-cream-100/50 dark:bg-teal-950/50">
+    <Section className="bg-cream-100/50 dark:bg-surface-alt/40">
       <SectionHeader
         eyebrow="Testimonios"
         title="Voces del mercado premium de dominios"
@@ -42,17 +42,17 @@ export function Testimonials() {
           <motion.figure
             key={q.author}
             variants={scaleIn}
-            className="rounded-3xl border border-teal-800/10 bg-cream-50 p-7 dark:border-teal-700/25 dark:bg-teal-900/30"
+            className="card-surface rounded-3xl border border-teal-800/10 bg-cream-50 p-7"
           >
-            <blockquote className="text-neutral-700 dark:text-neutral-200">
+            <blockquote className="text-neutral-700 dark:text-muted">
               <p className="leading-relaxed">&ldquo;{q.text}&rdquo;</p>
             </blockquote>
-            <figcaption className="mt-6 border-t border-teal-800/10 pt-4 dark:border-teal-700/30">
+            <figcaption className="mt-6 border-t border-teal-800/10 pt-4 dark:border-sage-400/20">
               <cite className="not-italic">
-                <span className="font-semibold text-neutral-900 dark:text-cream-50">
+                <span className="font-semibold text-neutral-900 dark:text-foreground">
                   {q.author}
                 </span>
-                <span className="mt-1 block text-sm text-neutral-500 dark:text-neutral-400">
+                <span className="mt-1 block text-sm text-neutral-500 dark:text-muted">
                   {q.role}
                 </span>
               </cite>
