@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+:root {
+  --cream-50: #faf8f5;
+  --cream-100: #f3efe8;
+  --teal-700: #0f766e;
+  --teal-800: #115e59;
+  --teal-950: #042f2e;
+  --sage-300: #a3bffa;
+  --sage-400: #8ba3f0;
+  --amber-400: #d4a574;
+  --amber-600: #b8860b;
+  --neutral-900: #1c1917;
+  --background: var(--cream-50);
+  --foreground: var(--neutral-900);
+}
+
+.dark {
+  --background: #042f2e;
+  --foreground: #faf8f5;
+  --cream-50: #0a3d38;
+  --cream-100: #0f4a44;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-cream-50: var(--cream-50);
+  --color-cream-100: var(--cream-100);
+  --color-teal-300: #5eead4;
+  --color-teal-400: #2dd4bf;
+  --color-teal-500: #14b8a6;
+  --color-teal-600: #0d9488;
+  --color-teal-700: #0f766e;
+  --color-teal-800: #115e59;
+  --color-teal-900: #134e4a;
+  --color-teal-950: #042f2e;
+  --color-sage-300: #a3bffa;
+  --color-sage-400: #8ba3f0;
+  --color-sage-500: #6b8de8;
+  --color-amber-400: #d4a574;
+  --color-amber-500: #c9a227;
+  --color-amber-600: #b8860b;
+  --color-amber-700: #92680a;
+  --color-amber-950: #422006;
+  --color-neutral-300: #d6d3d1;
+  --color-neutral-400: #a8a29e;
+  --color-neutral-500: #78716c;
+  --color-neutral-600: #57534e;
+  --color-neutral-700: #44403c;
+  --color-neutral-800: #292524;
+  --color-neutral-900: #1c1917;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.grain {
+  position: relative;
+}
+
+.grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.08'/%3E%3C/svg%3E");
+  pointer-events: none;
+  opacity: 0.4;
+}
+
+.page-gradient {
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgb(15 118 110 / 0.12), transparent),
+    radial-gradient(ellipse 60% 40% at 100% 0%, rgb(163 191 250 / 0.15), transparent),
+    var(--background);
+}
+
+.dark .page-gradient {
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgb(45 212 191 / 0.08), transparent),
+    radial-gradient(ellipse 60% 40% at 100% 0%, rgb(163 191 250 / 0.06), transparent),
+    var(--background);
+}
