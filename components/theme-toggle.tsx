@@ -15,7 +15,7 @@ export function ThemeToggle() {
     return (
       <button
         type="button"
-        className="h-10 w-10 rounded-full border border-teal-800/10 dark:border-sage-400/25"
+        className="h-10 w-10 rounded-full border border-[var(--border)]"
         aria-hidden
       />
     );
@@ -27,7 +27,7 @@ export function ThemeToggle() {
     <button
       type="button"
       onClick={() => setTheme(isDark ? "light" : "dark")}
-      className="flex h-10 w-10 items-center justify-center rounded-full border border-teal-800/15 text-teal-800 transition hover:bg-teal-700/10 dark:border-sage-400/30 dark:text-foreground dark:hover:bg-surface-alt"
+      className="flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border)] text-heading transition hover:bg-surface-raised"
       aria-label={isDark ? "Activar modo claro" : "Activar modo oscuro"}
     >
       {isDark ? (

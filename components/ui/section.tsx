@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { fadeUp } from "@/lib/motion";
+import { text } from "@/lib/styles";
 
 type SectionProps = {
   id?: string;
@@ -49,20 +50,20 @@ export function SectionHeader({
   return (
     <header className="mb-12 max-w-3xl md:mb-16">
       {eyebrow && (
-        <p className="mb-3 text-sm font-medium tracking-wide text-teal-700 uppercase dark:text-sage-300">
+        <p
+          className={`mb-3 text-sm font-semibold tracking-widest uppercase ${text.label}`}
+        >
           {eyebrow}
         </p>
       )}
       <h2
         id={id}
-        className="font-display text-3xl leading-tight text-neutral-900 sm:text-4xl md:text-5xl dark:text-foreground"
+        className={`font-display text-3xl leading-tight sm:text-4xl md:text-5xl ${text.heading}`}
       >
         {title}
       </h2>
       {description && (
-        <p className="mt-4 text-lg leading-relaxed text-neutral-600 dark:text-muted">
-          {description}
-        </p>
+        <p className={`mt-4 text-lg leading-relaxed ${text.body}`}>{description}</p>
       )}
     </header>
   );

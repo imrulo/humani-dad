@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { Section, SectionHeader } from "@/components/ui/section";
 import { staggerContainer, scaleIn } from "@/lib/motion";
+import { surface, text } from "@/lib/styles";
 
 const quotes = [
   {
@@ -24,7 +25,7 @@ const quotes = [
 
 export function Testimonials() {
   return (
-    <Section className="bg-cream-100/50 dark:bg-surface-alt/40">
+    <Section className={surface.section}>
       <SectionHeader
         eyebrow="Testimonios"
         title="Voces del mercado premium de dominios"
@@ -42,19 +43,15 @@ export function Testimonials() {
           <motion.figure
             key={q.author}
             variants={scaleIn}
-            className="card-surface rounded-3xl border border-teal-800/10 bg-cream-50 p-7"
+            className={`rounded-3xl p-7 ${surface.card}`}
           >
-            <blockquote className="text-neutral-700 dark:text-muted">
+            <blockquote className={text.body}>
               <p className="leading-relaxed">&ldquo;{q.text}&rdquo;</p>
             </blockquote>
-            <figcaption className="mt-6 border-t border-teal-800/10 pt-4 dark:border-sage-400/20">
+            <figcaption className="mt-6 border-t border-[var(--border)] pt-4">
               <cite className="not-italic">
-                <span className="font-semibold text-neutral-900 dark:text-foreground">
-                  {q.author}
-                </span>
-                <span className="mt-1 block text-sm text-neutral-500 dark:text-muted">
-                  {q.role}
-                </span>
+                <span className={`font-semibold ${text.heading}`}>{q.author}</span>
+                <span className={`mt-1 block text-sm ${text.muted}`}>{q.role}</span>
               </cite>
             </figcaption>
           </motion.figure>

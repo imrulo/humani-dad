@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { Section, SectionHeader } from "@/components/ui/section";
 import { staggerContainer, scaleIn } from "@/lib/motion";
+import { surface, text } from "@/lib/styles";
 
 const cases = [
   {
@@ -39,7 +40,7 @@ const cases = [
 
 export function UseCases() {
   return (
-    <Section className="bg-cream-100/40 dark:bg-surface-alt/35">
+    <Section className={surface.section}>
       <SectionHeader
         eyebrow="Casos de uso"
         title="Seis caminos claros para monetizar la narrativa"
@@ -57,15 +58,15 @@ export function UseCases() {
           <motion.article
             key={item.title}
             variants={scaleIn}
-            className="card-surface flex flex-col rounded-2xl border border-teal-800/10 bg-cream-50 p-6"
+            className={`flex flex-col rounded-2xl p-6 ${surface.card}`}
           >
-            <span className="mb-3 w-fit rounded-full bg-sage-400/25 px-3 py-1 text-xs font-semibold tracking-wide text-teal-800 uppercase dark:bg-sage-500/15 dark:text-sage-300">
+            <span
+              className={`mb-3 w-fit rounded-full bg-sage-400/25 px-3 py-1 text-xs font-semibold tracking-wide uppercase dark:bg-white/10 ${text.label}`}
+            >
               {item.tag}
             </span>
-            <h3 className="text-lg font-semibold text-neutral-900 dark:text-foreground">
-              {item.title}
-            </h3>
-            <p className="mt-2 flex-1 text-sm leading-relaxed text-neutral-600 dark:text-muted">
+            <h3 className={`text-lg font-semibold ${text.heading}`}>{item.title}</h3>
+            <p className={`mt-2 flex-1 text-sm leading-relaxed ${text.body}`}>
               {item.description}
             </p>
           </motion.article>

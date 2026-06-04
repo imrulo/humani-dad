@@ -1,36 +1,50 @@
 @import "tailwindcss";
 
+/* ─── Light theme ─── */
 :root {
   --cream-50: #faf8f5;
   --cream-100: #f3efe8;
-  --teal-700: #0f766e;
-  --teal-800: #115e59;
   --background: #faf8f5;
-  --foreground: #1c1917;
+  --section: #f3efe8;
   --surface: #ffffff;
-  --surface-alt: #f3efe8;
-  --text-muted: #57534e;
-  --border-subtle: rgb(15 118 110 / 0.12);
+  --surface-raised: #f8f6f2;
+  --heading: #1c1917;
+  --body: #44403c;
+  --muted: #57534e;
+  --label: #0f766e;
+  --accent: #0f766e;
+  --accent-warm: #92680a;
+  --border: rgb(15 118 110 / 0.14);
 }
 
+/* ─── Dark theme: charcoal base + clear hierarchy (WCAG AA) ─── */
 .dark {
-  /* Warm empathetic dark — not black */
-  --background: #1c3a36;
-  --foreground: #f7f3ec;
-  --surface: #2a524c;
-  --surface-alt: #325e58;
-  --text-muted: #b5ccc6;
-  --border-subtle: rgb(163 191 250 / 0.22);
+  --background: #0f1312;
+  --section: #141a19;
+  --surface: #1c2422;
+  --surface-raised: #24302e;
+  --heading: #ffffff;
+  --body: #d8e5e2;
+  --muted: #9eb3ae;
+  --label: #b8ccf8;
+  --accent: #5eead4;
+  --accent-warm: #e8c9a0;
+  --border: rgba(255, 255, 255, 0.12);
 }
 
 @theme inline {
   --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-section: var(--section);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-heading: var(--heading);
+  --color-body: var(--body);
+  --color-muted: var(--muted);
+  --color-label: var(--label);
+  --color-accent: var(--accent);
+  --color-accent-warm: var(--accent-warm);
   --color-cream-50: var(--cream-50);
   --color-cream-100: var(--cream-100);
-  --color-surface: var(--surface);
-  --color-surface-alt: var(--surface-alt);
-  --color-muted: var(--text-muted);
   --color-teal-300: #5eead4;
   --color-teal-400: #2dd4bf;
   --color-teal-500: #14b8a6;
@@ -38,33 +52,13 @@
   --color-teal-700: #0f766e;
   --color-teal-800: #115e59;
   --color-teal-900: #134e4a;
-  --color-teal-950: #042f2e;
   --color-sage-300: #a3bffa;
   --color-sage-400: #8ba3f0;
-  --color-sage-500: #6b8de8;
   --color-amber-400: #e8c9a0;
   --color-amber-500: #d4a574;
-  --color-amber-600: #c9a227;
-  --color-amber-700: #b8860b;
-  --color-neutral-300: #d6d3d1;
-  --color-neutral-400: #a8a29e;
-  --color-neutral-500: #78716c;
-  --color-neutral-600: #57534e;
-  --color-neutral-700: #44403c;
-  --color-neutral-800: #292524;
   --color-neutral-900: #1c1917;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
-}
-
-.dark {
-  --color-neutral-300: #c8ddd8;
-  --color-neutral-400: #aec9c3;
-  --color-neutral-500: #8fb3ac;
-  --color-neutral-600: #b5ccc6;
-  --color-neutral-700: #d4e4e0;
-  --color-neutral-800: #e8f0ee;
-  --color-neutral-900: #f7f3ec;
 }
 
 html {
@@ -73,12 +67,52 @@ html {
 
 body {
   background: var(--background);
-  color: var(--foreground);
+  color: var(--body);
   font-family: var(--font-sans);
 }
 
 .font-display {
   font-family: var(--font-display);
+}
+
+/* Semantic typography */
+.text-heading {
+  color: var(--heading);
+}
+
+.text-body {
+  color: var(--body);
+}
+
+.text-muted {
+  color: var(--muted);
+}
+
+.text-label {
+  color: var(--label);
+}
+
+.text-accent {
+  color: var(--accent);
+}
+
+.text-accent-warm {
+  color: var(--accent-warm);
+}
+
+/* Surfaces */
+.section-band {
+  background-color: var(--section);
+}
+
+.card-surface {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.card-raised {
+  background-color: var(--surface-raised);
+  border: 1px solid var(--border);
 }
 
 .grain {
@@ -91,25 +125,31 @@ body {
   inset: 0;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.08'/%3E%3C/svg%3E");
   pointer-events: none;
-  opacity: 0.35;
+  opacity: 0.25;
 }
 
 .page-gradient {
   background:
-    radial-gradient(ellipse 80% 50% at 50% -10%, rgb(15 118 110 / 0.12), transparent),
-    radial-gradient(ellipse 60% 40% at 100% 0%, rgb(163 191 250 / 0.15), transparent),
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgb(15 118 110 / 0.1), transparent),
+    radial-gradient(ellipse 60% 40% at 100% 0%, rgb(163 191 250 / 0.12), transparent),
     var(--background);
 }
 
 .dark .page-gradient {
   background:
-    radial-gradient(ellipse 90% 55% at 50% -15%, rgb(45 212 191 / 0.14), transparent),
-    radial-gradient(ellipse 70% 45% at 100% 10%, rgb(163 191 250 / 0.12), transparent),
-    radial-gradient(ellipse 50% 40% at 0% 80%, rgb(212 165 116 / 0.08), transparent),
+    radial-gradient(ellipse 70% 45% at 50% -10%, rgb(94 234 212 / 0.07), transparent),
+    radial-gradient(ellipse 50% 35% at 100% 0%, rgb(163 191 250 / 0.05), transparent),
     var(--background);
 }
 
-.dark .card-surface {
-  border-color: var(--border-subtle);
-  background-color: var(--surface);
+.dark .glow-teal {
+  background-color: rgb(94 234 212 / 0.06);
+}
+
+.dark .glow-sage {
+  background-color: rgb(163 191 250 / 0.05);
+}
+
+.dark .glow-amber {
+  background-color: rgb(232 201 160 / 0.04);
 }
