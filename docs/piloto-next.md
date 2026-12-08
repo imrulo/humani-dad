@@ -26,7 +26,8 @@ npm run smoke
 El guard comprueba copias de Next resueltas en el lock, incluidas las anidadas,
 y las contrasta con los manifiestos en disco. Rechaza versiones previas al
 mínimo, rangos y prereleases. CI repite el procedimiento con un token de lectura.
-No hay un paso de publicación en el workflow.
+`npm run build` ejecuta también el guard mediante `prebuild`, incluido el build
+de Vercel. No hay un paso de publicación en el workflow.
 
 Playwright arranca el build en `127.0.0.1:4173`. Comprueba escritorio y móvil,
 cambio de tema persistente, navegación, CTA sin enviar mensajes, metadatos,
