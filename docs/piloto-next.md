@@ -40,6 +40,16 @@ en otra terminal y ejecutar `mkdir -p artifacts && npm run lighthouse`.
 está en `artifacts/lighthouse.json`. Las mediciones dependen del entorno;
 no sustituyen métricas reales de usuarios.
 
+### Evidencia local
+
+En Node 24.23.0/npm 11.21.3: instalación limpia y guard OK, 3 pruebas unitarias,
+ESLint y tipos sin errores, build estático y 4 pruebas Playwright aprobadas.
+Capturas del mismo build: [escritorio claro](piloto-desktop.webp) y
+[móvil oscuro](piloto-mobile.webp). Lighthouse 13.7.0 móvil en Chrome 157
+contra `127.0.0.1`: rendimiento **95**, accesibilidad **100**, buenas prácticas
+**100**, SEO **100**; LCP 2,8 s, TBT 70 ms, CLS 0. Son resultados de laboratorio
+local, no pruebas contra la web de producción del dominio.
+
 ## Preview, piloto y reversión
 
 1. Verificar por ID de proyecto (`prj_6AGC3Te59T1pyhisJV7d5ED3B5eo`), SHA y
