@@ -5,7 +5,7 @@ Landing page premium para la venta del dominio **humani.dad** — narrativa en e
 ## Desarrollo
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
@@ -18,20 +18,16 @@ npm run build
 npm start
 ```
 
-## Despliegue en Vercel
+## Piloto en Vercel
 
-1. Importa el repositorio en [vercel.com/new](https://vercel.com/new) (cuenta GitHub `imrulo`).
-2. Framework preset: **Next.js** (detectado automáticamente).
-3. Build: `npm run build` · Output: `.next` (default) · Install: `npm install`.
-4. No se requieren variables de entorno para esta landing.
-5. Tras el deploy, asigna el dominio `humani.dad` en **Project → Settings → Domains**.
+Este repositorio corresponde al proyecto Next.js **`humani-dad`**
+(`prj_6AGC3Te59T1pyhisJV7d5ED3B5eo`, equipo `imrulos-projects`).
+Su alias de producción es **`humani-dad.vercel.app`**. El dominio `humani.dad`
+corresponde al proyecto Vite distinto `humanidad`. No asignar ni transferir ese
+dominio ni `www.humani.dad` a este proyecto.
 
-CLI alternativa (con [Vercel CLI](https://vercel.com/docs/cli)):
-
-```bash
-npx vercel
-npx vercel --prod
-```
+Utilizar la URL única de **Preview** generada para la rama y el SHA del piloto.
+Kit de comprobación, evidencias y criterio de promoción: [piloto Next 16](docs/piloto-next.md).
 
 ## Stack
 
